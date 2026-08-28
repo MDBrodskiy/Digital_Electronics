@@ -20,6 +20,7 @@
 ## Table of Contents
 
 * [**Notes**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Notes/)
+    * [**Analog Electronics**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Notes/Topic1.pdf)
 * [**Homework**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Homework/)
 
 <!--
