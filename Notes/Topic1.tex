@@ -1,0 +1,92 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Written By Michael Brodskiy
+% Class: Sensors & Digital Electronics
+% Professor: M. Paranjape
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\include{Includes.tex}
+
+\title{Analog Electronics}
+\date{\today}
+\author{Michael Brodskiy\\ \small Professor: M. Paranjape}
+
+\begin{document}
+
+\maketitle
+
+\begin{itemize}
+
+  \item Operational Amplifiers
+
+    \begin{itemize}
+        
+      \item Contains inverting and non-inverting inputs
+
+      \item Contains a voltage output
+
+      \item Takes in a power source from two inputs
+
+      \item Very high gain/amplification ($A > 10^5$)
+
+      \item Very high input resistance/impedance
+
+      \item Output voltage gain can be calculated using:
+
+        $$V_{out}=A(V_{in}^{+}-V_{in}^-)$$
+
+      \item Output is limited to be within voltage supply maximums
+
+      \item When the amplification hits the maximum voltage for the entirety of the input waveform, it forms a square wave at the output
+
+      \item A comparator compares the two input signals with each other and tells which is bigger
+
+      \item Op-amps are typically used with feedback
+
+      \item Positive feedback is when the output is added to the input (think auditorium when a microphone catches a speaker)
+
+      \item Negative feedback is where the output is subtracted from the input
+
+        \begin{itemize}
+
+          \item This is used to significantly reduce the gain to make a much more useful and stable system
+
+        \end{itemize}
+
+      \item Rules for Analysis (When Feedback is Present)
+
+        \begin{itemize}
+
+          \item The voltage difference between the inputs is maintained to be zero volts
+
+          \item The input terminals of the op-amp draw no current
+
+        \end{itemize}
+
+      \item Example: An Inverting Amplifier
+
+        \begin{itemize}
+
+          \item Terminal 2 (non-inverting input) is grounded
+
+          \item There is a resistor ($R_1$) at terminal 1 (inverting input), and a resistor connecting the input and output ($R_2$)
+
+          \item The voltage gain is then:
+
+            $$A=-\frac{R_2}{R_1}$$
+
+        \end{itemize}
+
+      \item Example: A Non-Inverting Amplifier
+
+        \begin{itemize}
+
+          \item Similar to the inverting, except the resistors are placed on the second terminal, instead of the first (\textit{i}.\textit{e}.\ swap the ground and $V_{in}$)
+
+        \end{itemize}
+
+    \end{itemize}
+
+\end{itemize}
+
+\end{document}
+
