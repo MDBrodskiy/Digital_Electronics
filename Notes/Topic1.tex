@@ -150,6 +150,53 @@
 
     \end{itemize}
 
+  \item Impedances ($Z$)
+
+    \begin{itemize}
+
+      \item From Ohm's Law, we have $V=IR$ or $v(t)=i(t)R$
+
+      \item Equivalently, for impedances we have $V=IZ$ and $v(t)=i(t)Z$
+
+      \item We will now deal with inputs:
+
+        $$v(t)=V_oe^{j\omega t}$$
+        $$i(t)=I_oe^{j\omega t}$$
+
+        \begin{itemize}
+
+          \item Thus, for $R$, we now have:
+
+            $$I_o=\frac{V_o}{R}$$
+
+          \item For capacitors, we have:
+
+            $$i_C(t)=C\frac{dV_c(t)}{dt}$$
+            $$I_o=Cj\omega V_o$$
+            $$R\to Z_C=\frac{1}{j\omega C}=-\frac{j}{\omega C}$$
+
+          \item The phase shift between current and voltage is $90^{\circ}$
+
+        \end{itemize}
+
+    \end{itemize}
+
+  \item Filters
+
+    \begin{itemize}
+
+      \item Low Pass Filter (LPF) — Passes lower frequencies, attenuates higher frequencies
+
+      \item High Pass Filter (HPF) — Passes higher frequencies, attenuates lower frequencies
+
+      \item Band-Pass Filter (BPF) — Passes a band of frequencies, but attenuates ones outside the configured range
+
+      \item Notch (Band-reject) Filter — Attenuates only a specific frequency
+
+      \item Inverse Notch (Band-reject) Filter — Passes only a specific frequency
+
+    \end{itemize}
+
 \end{itemize}
 
 \end{document}
