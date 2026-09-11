@@ -1,0 +1,104 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Written By Michael Brodskiy
+% Class: Sensors & Digital Electronics
+% Professor: M. Paranjape
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\include{Includes.tex}
+
+\title{Digital Electronics}
+\date{\today}
+\author{Michael Brodskiy\\ \small Professor: M. Paranjape}
+
+\begin{document}
+
+\maketitle
+
+\begin{itemize}
+
+  \item Digital signals are used extensively in computation, data processing, data handling, control systems, communications, and measurements
+
+  \item Many tasks previously accomplished using analog systems are now performed digitally because of the greater accuracy and reliability
+
+  \item In a digital system, the physical quantities or signals can only assume a finite number of discrete values, while with an analog system, the signals may vary continuously over a specified range
+
+  \item The most common digital signals are binary signals
+
+  \item Many of the subsystems within a digital system take the form of a switching network, which can have one or more inputs and one or more outputs; all inputs/outputs can only take on discrete values. Two types of switching networks exist:
+
+    \begin{itemize}
+
+      \item Combinational Network — The output values depend only on the present value of the inputs and not on past values (no memory); the basic building blocks are called logic gates, and the interconnection of these elements to properly represent a combinational digital system requires logic design
+
+      \item Sequential Network — The outputs depend on both the present and past input values, and thus, this network is said to have memory since it must remember something about past inputs; generally, such networks comprise of combinational networks with added memory elements
+
+    \end{itemize}
+
+  \item Switching devices used in digital systems tend to be two-state devices — that is, the outputs can assume only two different discrete values (ON/OFF, HIGH/LOW, 1/0, etc.). Since this is the case, it is natural to use binary number representations internally in digital systems since this type of number system uses only two symbols
+
+  \item Before looking at logic elements (and how computers handle numbers), we first look at a variety of number systems
+
+  \item When a decimal, or base 10, number is written, positional notation used. That is, each digit is multiplied by an appropriate power of 10, depending on its position in the number:
+
+    $$953.78_{10}=9\cdot10^2+5\cdot10^1+3\cdot10^0+7\cdot10^{-1}+8\cdot10^{-2}$$
+
+  \item Binary Numbers
+
+    \begin{itemize}
+
+      \item Referred to as a base 2 number system
+
+      \item Each binary digit is called a bit
+
+      \item As with base 10, base 2 numbers are multiplied by a weighting value to the power of 2:
+
+        $$1011.11_2=1\cdot 2^3 + 0\cdot2^2 + 1\cdot2^1+1\cdot2^0+1\cdot2^{-1}+1\cdot2^{-2}=11.75_{10}$$
+
+    \end{itemize}
+
+  \item Octal Numbers
+
+    \begin{itemize}
+
+      \item If $R=8$, the number system is called octal, and 0-7 are used as number symbols in this system:
+
+        $$2457_8=2\cdot512+4\cdot64+5\cdot8+7\cdot1=1327_{10}$$
+
+    \end{itemize}
+
+  \item Hexadecimal Numbers
+
+    \begin{itemize}
+
+      \item If $R=16$, the number system is called hexadecimal, and 16 different individual number symbols are needed to express a number; in this case, letters are used to represent digits greater than 9:
+
+        $$A2F_{16}=10\cdot16^2+2\cdot16^1+15\cdot16^0=2607_{10}$$
+
+    \end{itemize}
+
+  \item Binary Arithmetic
+
+    \begin{itemize}
+
+      \item Arithmetic operations in digital systems are usually done in binary because the design of logic networks to perform the arithmetic functions is much easier than for decimal
+
+        \begin{itemize}
+
+          \item Addition:
+
+            $$1101 + 1011 = 11000$$
+
+          \item Subtraction:
+
+            $$11101 - 10011 = 01010$$
+            $$10000 - 00011 = 01101$$
+            $$111001 - 001011 = 101110$$
+
+        \end{itemize}
+
+    \end{itemize}
+
+\end{itemize}
+
+\end{document}
+
