@@ -175,6 +175,36 @@
 
     \end{itemize}
 
+  \item Negative Numbers
+
+    \begin{itemize}
+
+      \item Simplest wasy is that the most significant (leading) bit determines the sign, with 0 corresponding to positive and 1 corresponding to negative
+
+      \item One's Compliment
+
+        \begin{itemize}
+
+          \item For an 8-bit state, with $2^8=256$ possible combinations, we can consider $00000000$ to $01111111$ as $0$ to $127$ and $10000000$ to $11111111$ as $-0$ to $-127$
+
+          \item If the same but negative number is added, we get all ones, or negative zero. This is where we form the two's compliment, or essentially the one's compliment plus one
+
+        \end{itemize}
+
+      \item A quick way to get two's compliment numbers (and back)
+
+        \begin{itemize}
+
+          \item Start at the least significant bit
+
+          \item Keep the same bit until you reach the firs t``1''
+
+          \item Keep that ``1'' and flip every subsequent bit
+
+        \end{itemize}
+
+    \end{itemize}
+
 \end{itemize}
 
 \end{document}
