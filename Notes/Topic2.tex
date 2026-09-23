@@ -142,8 +142,8 @@
 
               \item The operation of a MOSFET in digital systems can be written as:
 
-                $$\text{extreme values (NM0S) of }V_g\to\left\{\begin{array}{ll} V_G=0\Leftarrow& \text{ Switch open}\\V_G=5\Leftarrow&\text{ Switch closed}$$
-                $$\text{extreme values (PM0S) of }V_g\to\left\{\begin{array}{ll} V_G=0\Leftarrow& \text{ Switch closed}\\V_G=5\Leftarrow&\text{ Switch open}$$
+                $$\text{extreme values (NM0S) of }V_g\to\left\{\begin{array}{ll} V_G=0\Leftarrow& \text{ Switch open}\\V_G=5\Leftarrow&\text{ Switch closed}\end{array}$$
+                $$\text{extreme values (PM0S) of }V_g\to\left\{\begin{array}{ll} V_G=0\Leftarrow& \text{ Switch closed}\\V_G=5\Leftarrow&\text{ Switch open}\end{array}$$
 
               \item Having a PMOS and NMOS together forms a CMOS (complimentary)
 
@@ -200,6 +200,58 @@
           \item Keep the same bit until you reach the firs t``1''
 
           \item Keep that ``1'' and flip every subsequent bit
+
+        \end{itemize}
+
+    \end{itemize}
+
+  \item Boolean Algebra
+
+    \begin{itemize}
+
+      \item DeMorgan's Law for Inversion
+
+        $$(X+Y)\prime=X\prime\cdot Y\prime$$
+
+        \begin{itemize}
+
+          \item Replace a variable with its inverse
+
+          \item $0\leftrightarrow 1$
+
+          \item $+\leftrightarrow \cdot$
+
+        \end{itemize}
+
+      \item Duality
+
+        \begin{itemize}
+
+          \item For any expression, $F$, its dual $F^D$ is found by replacing $0\leftrightarrow1$, $\cdot\leftrightarrow +$ and variables remain the same
+
+        \end{itemize}     iteration #  1     ecut=    40.00 Ry     beta= 0.70
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     Davidson diagonalization with overlap
+     ethr =  6.23E-04,  avg # of iterations =  1.4
+
+     total cpu time spent up to now is        1.1 secs
+
+     total energy              =     -93.45033186 Ry
+     estimated scf accuracy    <       0.05395366 Ry
+
+
+      \item Consesnsus Theorem
+
+        $$F=XY+X\prime Z+YZ=XY+X\prime Z$$
+
+        \begin{itemize}
+
+          \item In general for some $X\square$ and another term $X\prime\Delta$, $\square\Delta$ is the consensus term (like $AB$ and $A\prime C$ have $BC$ as the consensus)
 
         \end{itemize}
 
