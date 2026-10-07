@@ -387,6 +387,46 @@
 
       \item The process of converting an analog signal into a digital (binary) code relies on quantization
 
+      \item The 10 volts at the top is the rail voltage, and the applied signal must be below this threshold
+
+      \item Analog-to-digital conversion occurs better if the reference voltages are ``finer''
+
+    \end{itemize}
+
+  \item Binary-Weighted Input Digital-to-Analog Converters (Summing Amplifiers)
+
+    \begin{itemize}
+
+      \item Digital or binary numbers $D_3D_2D_1D_0$ are applied with respective resistance values of $8R,4R,2R,$ and $R$
+
+      \item Tied together in between $D_1$ and $D_2$, this is connecting to the inverting input of an amplifier, with $R_f$ connecting this input and the output
+
+      \item The non-inverting input is tied to the ground
+
+    \end{itemize}
+
+  \item Sequential Networks
+
+    \begin{itemize}
+
+      \item Up to now, we have worked on combinational networks
+
+      \item The ouput depends on the value of the inputs and also present value of $Q$
+
+      \item The next value of $Q$ (called the next state, $Q^+$), will depend on the present value of $Q$
+
+      \item Sequential networks are therefore able to ``remember'' the past set of inputs
+
+      \item A flip-flop is a basic memory storage device
+
+        \begin{itemize}
+
+          \item These come in varieties
+
+          \item Exists in one of two possible stable output states (bistable), known as an SR (set-reset) flip-flop
+
+        \end{itemize}
+
     \end{itemize}
 
 \end{itemize}
