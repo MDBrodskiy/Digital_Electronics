@@ -425,7 +425,53 @@
 
           \item Exists in one of two possible stable output states (bistable), known as an SR (set-reset) flip-flop
 
+          \item For SR flip-flops, $S=R=1$ is forbidden
+
         \end{itemize}
+
+    \end{itemize}
+
+  \item Timing Diagrams
+
+    \begin{itemize}
+        
+      \item All gates have propagation delays from an input change to result in an output change
+
+      \item SR flip-flops are logic-level sensitive, or $Q^+$ sets or resets only after $S$ and $R$ inputs have reached their high or low value
+
+      \item Flip-flops can also trigger output changes on clock pulses (synchronization)
+
+    \end{itemize}
+
+  \item Clocked Flip-Flops
+
+    \begin{itemize}
+
+      \item Common to be in large digital networks for synchronization
+
+      \item Pulse generator to set the clock
+
+      \item Other commonly seen inputs for clocked flip-flops:
+
+        \begin{itemize}
+
+          \item Preset $\to$ $Q^+=1$ (like set)
+
+          \item Clear $\to$ $Q^+=0$ (like reset)
+
+          \item These inputs are important because they work asynchronously
+
+        \end{itemize}
+
+    \end{itemize}
+
+  \item Trigger/Toggle Flip-Flop (T-FF)
+
+    \begin{itemize}
+
+      \item Only one input ($T$) which, when activated, the flip-flop changes state
+
+      \item T-FF's don't come in clocked varieties
 
     \end{itemize}
 
