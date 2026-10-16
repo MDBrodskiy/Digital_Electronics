@@ -22,6 +22,7 @@
 * [**Notes**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Notes/)
     * [**Analog Electronics**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Notes/Topic1.pdf)
     * [**Digital Electronics**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Notes/Topic2.pdf)
+    * [**Sequential Network Design**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Notes/Topic3.pdf)
 * [**Homework**](https://github.com/MDBrodskiy/Digital_Electronics/tree/master/Homework/)
 
 <!--
