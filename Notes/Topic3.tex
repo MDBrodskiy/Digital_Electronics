@@ -26,6 +26,69 @@
 
   \item Another sequence is given by a state graph or diagram
 
+    \begin{itemize}
+
+      \item A state diagram shows a flow of states from one to the next, such as:
+
+        $$\boxed{000}\to\boxed{100}\to\boxed{111}\to\boxed{010}\to\boxed{011}\to\boxed{000}$$
+
+      \item A ``toggle'' next state table can be constructed as:
+
+        \begin{center}
+          \begin{tabular}[H]{|ccc|ccc|}
+            \hline
+            $A$ & $B$ & $C$ & $A^+$ & $B^+$ & $C^+$\\
+            \hline
+            0 & 0 & 0 & 1 & 0 & 0\\
+            0 & 0 & 1 & x & x & x\\
+            0 & 1 & 0 & 0 & 1 & 1\\
+            0 & 1 & 1 & 0 & 0 & 0\\
+            1 & 0 & 0 & 1 & 1 & 1\\
+            1 & 0 & 1 & x & x & x\\
+            1 & 1 & 0 & x & x & x\\
+            1 & 1 & 1 & 0 & 1 & 0\\
+            \hline
+          \end{tabular}
+        \end{center}
+
+      \item Although we can use the state table to find equations for $J_i$ and $K_i$ where $i\in\left\{ A,B,C \right\}$ to develop JK-FF's for the state table, we can use a shortcut method:
+
+        \begin{itemize}
+
+          \item We can get $J_i$ and $K_i$ from the $Q^+$ map
+
+          \item $J_i,K_i\neq f(i)$, or each $J$ and $K$ is not a function of the variable it references ($A,B,C$)
+
+          \item From the K-maps of $Q^+$, for $Q=0\to J=Q^+$ (and for $J_A$ if it is independent of $A$)
+
+          \item Also, for $Q=1\to K=(Q^+)\prime$ or $K\prime =Q^+$
+
+        \end{itemize}
+
+      \item We may recall our characteristic equations for each type of flip flop as:
+
+        \begin{itemize}
+
+          \item D-FF:
+
+            $$Q^+=D$$
+
+          \item T-FF:
+
+            $$Q^+=T\oplus =TQ\prime+T\prime Q$$
+
+          \item SR-FF:
+
+            $$Q^+=S+R\prime Q$$
+
+          \item JK-FF:
+
+            $$Q^+=JQ\prime+K\prime Q$$
+
+        \end{itemize}
+
+    \end{itemize}
+
 \end{itemize}
 
 \end{document}
