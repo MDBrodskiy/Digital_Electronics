@@ -89,6 +89,44 @@
 
     \end{itemize}
 
+  \item Design of a Sequence Detector
+
+    \begin{itemize}
+
+      \item Any sequence ending in '101' will produce a $z=1$ (output) coincident with the last '1' in $x$ (input)
+
+      \item The network does not reset after a $z=1$ occurs
+
+      \item We can do this by using ``finite state machines'' (FSM), which are sequential networks that perform a pre-determined sequence of actions (outputs) depending on the sequence of events (inputs), and ``finite state automatons'' (FSA), which is a construct, made of states, designed to determine if an input should be accepted or rejected
+
+      \item Two types of FSMs are the Moore machine and the Mealy machine
+
+      \item Moore is a sequential network in which the final outputs depend only on the present state of the flip flops
+
+      \item Mealy is a sequential networks where the outputs depend on BOTH the present state of the flip flops and on the value of the network inputs
+
+        \begin{itemize}
+
+          \item The output is determined by the present state of flip-flops (for a given set of inputs) and when the input changes, the corresponding output changes immediately
+
+          \item A change of state occurs only on a clock pulse
+
+        \end{itemize}
+
+      \item Mealy Design:
+
+        \begin{itemize}
+
+          \item Let $S_o$ be the ``short state''
+
+          \item If $x=0$, stay in $S_o$ since the sequence doesn't start with `'0'
+
+          \item If $x=1$, go to $S_1$ to remember the first '1' of the sequence
+
+        \end{itemize}
+
+    \end{itemize}
+
 \end{itemize}
 
 \end{document}
